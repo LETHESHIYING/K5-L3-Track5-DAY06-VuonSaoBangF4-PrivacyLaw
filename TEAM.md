@@ -12,6 +12,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 |---:|---|---|---|---|
 | 1 | @kienHD03 | | | Vai A (pháp lý & capstone): `ngay-06/co-so-phap-ly.csv`, `ngay-06/dong-y.csv`, `capstone/dpia-nhap.md`; kiểm chéo nội dung pháp lý Charter và mục đích DPIA. |
 | 2 | @emvuthosan | | | Vai C (ẩn danh & rủi ro): `ngay-06/khai-quat.json`, `ngay-06/rui-ro.csv`; hỗ trợ rủi ro capstone, kiểm chéo luồng dữ liệu của vai B. |
+| 3 | @LETHESHIYING | Lê Thế Anh | 2A202603983 | Vai B: bản đồ mục đích, luồng dữ liệu và mục bảo vệ dữ liệu cá nhân trong Charter. |
 
 ## Vai trong ba chu trình và Lab 6
 
@@ -19,14 +20,19 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · cơ sở pháp lý | @kienHD03 | | @emvuthosan |
-| Chu trình 2 · yêu cầu của chủ thể | | @emvuthosan | |
+| Chu trình 1 · cơ sở pháp lý | @kienHD03 | @LETHESHIYING | @emvuthosan |
+| Chu trình 2 · yêu cầu của chủ thể | @LETHESHIYING | @emvuthosan | |
 | Chu trình 3 · k-ẩn danh | @emvuthosan | | @kienHD03 |
-| Lab 6 | | @kienHD03 | |
+| Lab 6 | | @kienHD03 | @LETHESHIYING |
 
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
+
+### @LETHESHIYING
+
+- Việc đã làm: Hoàn thành bản đồ mục đích, luồng dữ liệu FaceCheck/SafeScore và mục bảo vệ dữ liệu cá nhân trong Charter; kiểm tra bản đồ yêu cầu và bàn giao các điểm cần nhóm xác minh.
+- Điều học được: Tôi bước đầu hiểu về việc bảo vệ dữ liệu cá nhân ở góc độ quyền riêng tư, và nhận ra rằng khi xử lý hoặc sử dụng dữ liệu cần cân nhắc tác động đối với quyền riêng tư của mỗi người. Tôi vẫn cần tiếp tục học về cơ sở pháp lý, DPIA và các biện pháp bảo vệ cụ thể.
 
 ### @kienHD03
 
