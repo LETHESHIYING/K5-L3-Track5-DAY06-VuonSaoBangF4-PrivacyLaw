@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 06
 
-- **Tên nhóm**
-- **Lớp**
+- **Tên nhóm** Vườn Sao Băng F4
+- **Lớp** C202
 - **Nhóm đọc chéo DPIA của chúng tôi**
 
 ## Thành viên
@@ -10,9 +10,10 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | @kienHD03 | | | Vai A (pháp lý & capstone): `ngay-06/co-so-phap-ly.csv`, `ngay-06/dong-y.csv`, `capstone/dpia-nhap.md`; kiểm chéo nội dung pháp lý Charter và mục đích DPIA. |
-| 2 | @emvuthosan | | | Vai C (ẩn danh & rủi ro): `ngay-06/khai-quat.json`, `ngay-06/rui-ro.csv`; hỗ trợ rủi ro capstone, kiểm chéo luồng dữ liệu của vai B. |
+| 1 | @kienHD03 | Hoàng Đăng Kiên| 2A202603636| Vai A (pháp lý & capstone): `ngay-06/co-so-phap-ly.csv`, `ngay-06/dong-y.csv`, `capstone/dpia-nhap.md`; kiểm chéo nội dung pháp lý Charter và mục đích DPIA. |
+| 2 | @emvuthosan | Đào Trường Vũ | 2A202603721 | Vai C (ẩn danh & rủi ro): `ngay-06/khai-quat.json`, `ngay-06/rui-ro.csv`; hỗ trợ rủi ro capstone, kiểm chéo luồng dữ liệu của vai B. |
 | 3 | @LETHESHIYING | Lê Thế Anh | 2A202603983 | Vai B: bản đồ mục đích, luồng dữ liệu và mục bảo vệ dữ liệu cá nhân trong Charter. |
+| 4 | @bngcVu |Bùi Ngọc Vũ |2A202603463
 
 ## Vai trong ba chu trình và Lab 6
 
