@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 06
 
-- **Tên nhóm**
-- **Lớp**
+- **Tên nhóm** VuonSaoBangF4
+- **Lớp** K5-L3
 - **Nhóm đọc chéo DPIA của chúng tôi**
 
 ## Thành viên
@@ -13,6 +13,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 | 1 | @kienHD03 | | | Vai A (pháp lý & capstone): `ngay-06/co-so-phap-ly.csv`, `ngay-06/dong-y.csv`, `capstone/dpia-nhap.md`; kiểm chéo nội dung pháp lý Charter và mục đích DPIA. |
 | 2 | @emvuthosan | | | Vai C (ẩn danh & rủi ro): `ngay-06/khai-quat.json`, `ngay-06/rui-ro.csv`; hỗ trợ rủi ro capstone, kiểm chéo luồng dữ liệu của vai B. |
 | 3 | @LETHESHIYING | Lê Thế Anh | 2A202603983 | Vai B: bản đồ mục đích, luồng dữ liệu và mục bảo vệ dữ liệu cá nhân trong Charter. |
+| 4 | @bngcVu |Bùi Ngọc Vũ |2A202603463 | Vai D (tích hợp & kiểm tra cuối): `ngay-06/muc-dich.csv`, `ngay-06/dpia.md`, `ngay-06/lab-6.md`, `TEAM.md`, `ket-qua/dpia-tom-tat.md`. |
 
 ## Vai trong ba chu trình và Lab 6
 
@@ -21,9 +22,9 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
 | Chu trình 1 · cơ sở pháp lý | @kienHD03 | @LETHESHIYING | @emvuthosan |
-| Chu trình 2 · yêu cầu của chủ thể | @LETHESHIYING | @emvuthosan | |
-| Chu trình 3 · k-ẩn danh | @emvuthosan | | @kienHD03 |
-| Lab 6 | | @kienHD03 | @LETHESHIYING |
+| Chu trình 2 · yêu cầu của chủ thể | @LETHESHIYING | @emvuthosan | @bngcVu |
+| Chu trình 3 · k-ẩn danh | @emvuthosan | @bngcVu | @kienHD03 |
+| Lab 6 | @bngcVu | @kienHD03 | @LETHESHIYING |
 
 ## INDIVIDUAL
 
@@ -43,3 +44,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm: Khái quát tuổi theo khoảng 10 năm trong `ngay-06/khai-quat.json` để bảng 12 dòng đạt k = 3 (l = 1, không bỏ dòng nào); chạy phần mở rộng 300 chuyến (tuổi khoảng 30 năm, quận gộp thành vùng, bỏ nhóm nhỏ) đạt k = 5, l = 2, bỏ 9 dòng (3,0%) rồi khôi phục cấu hình 12 dòng. Lập `ngay-06/rui-ro.csv` với 10 rủi ro cho tài xế, trong đó thêm R9 (GPS ghi cả khi không chở khách) và R10 (gửi ảnh căn cước sang Singapore mỗi ca); rủi ro còn lại cao nhất là 6 (R1 lộ sinh trắc tại nhà cung cấp, R3 quyết định tự động).
 - Điều học được: Đạt k-ẩn danh chưa có nghĩa là an toàn: nhóm 30–39 · Quận 3 · Nữ có 3 người nhưng cả 3 cùng đi Bệnh viện Ung bướu (l = 1), nên biết một người thuộc nhóm là biết họ đi khám ung bướu; cần xét thêm l-đa dạng. Điểm rủi ro sau biện pháp chỉ là dự kiến khi biện pháp thật sự được làm, nên không hạ điểm cho đẹp (R1 giữ 6 vì nhà cung cấp vẫn được giữ ảnh 90 ngày).
+
+### @bngcVu
+
+- Việc đã làm: Tích hợp phần bàn giao của vai A, B, C; dùng trợ lý AI soạn bản nháp `ngay-06/muc-dich.csv`, `ngay-06/dpia.md`, `ngay-06/lab-6.md`; chạy `kiem_dpia.py` và `labkit` để kiểm tra.
+- Điều học được: 

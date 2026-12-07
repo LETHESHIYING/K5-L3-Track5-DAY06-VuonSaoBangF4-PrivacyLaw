@@ -1,2 +1,6 @@
 ma,muc_dich,co_so,truong_can,can_cu,ghi_chu
-P1,Chống cho mượn tài khoản tài xế,,,,
+P1,Chống cho mượn tài khoản tài xế (FaceCheck),THOA_THUAN,anh_khuon_mat;anh_cccd;vector_khuon_mat;ket_qua_khop;thoi_diem_quet,"Luật 91/2025/QH15 Điều 19 khoản 1 điểm d (cần Pháp chế xác nhận)","Giả định: thỏa thuận với tài xế có nêu xác thực và quét mặt là cần thiết. Chưa có bằng chứng; sinh trắc cần xét riêng. anh_cccd chỉ nên dùng lần đăng ký."
+P2,Tính điểm an toàn lái xe (SafeScore),THOA_THUAN,toa_do_gps;toc_do;gia_toc;diem_an_toan,"Luật 91/2025/QH15 Điều 19 khoản 1 điểm d (cần Pháp chế xác nhận)","Giả định chỉ áp dụng cho dữ liệu trong chuyến. Không bao gồm việc ghi khi tài xế không chở khách."
+P3,Xếp mức ưu tiên phân chuyến theo điểm an toàn,KHONG_CO,diem_an_toan;muc_uu_tien,"Chưa chứng minh được căn cứ theo Luật 91/2025/QH15 Điều 9 hoặc Điều 19","Ảnh hưởng thu nhập; không suy ra từ căn cứ của P2. Chưa triển khai."
+P4,Xét thưởng tháng và kỷ luật tài xế theo điểm,KHONG_CO,diem_an_toan,"Chưa chứng minh được căn cứ theo Luật 91/2025/QH15 Điều 9 hoặc Điều 19","Mục đích nằm trong đặc tả phần B bước 5. Cần xem hợp đồng và nội quy. Chưa triển khai."
+P5,Nhà cung cấp cải thiện mô hình bằng ảnh khuôn mặt,KHONG_CO,anh_khuon_mat,"Chưa chứng minh được căn cứ theo Luật 91/2025/QH15 Điều 9 hoặc Điều 19","Mục đích của bên thứ ba trong điều khoản FaceCheck; lời hứa ẩn danh hóa chưa được kiểm chứng. Chưa chấp nhận."
