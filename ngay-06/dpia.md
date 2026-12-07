@@ -1,4 +1,4 @@
-# DPIA · FaceCheck và SafeScore · Nhóm VuonSaoBangF4
+# DPIA · FaceCheck và SafeScore · Nhóm Vườn Sao Băng F4
 
 > Bản nháp do trợ lý AI soạn, nhóm cần duyệt. Chưa có chữ ký thật.
 >
@@ -37,7 +37,7 @@
 - Tài xế khiếu nại điểm an toàn hoặc khóa tài khoản sai ở đâu, ai xem lại: qua ứng dụng, tổng đài hoặc văn phòng. Trưởng vận hành tài xế phân công người không tham gia quyết định ban đầu xem lại và trả lời bằng văn bản. Không khóa hay giảm chuyến chỉ dựa trên kết quả tự động.
 - Thời hạn lưu ảnh, vector, GPS và việc khi hết hạn: hiện chưa có thời hạn. Đề xuất để Pháp chế và owner duyệt: ảnh quét xóa ngay sau khi so khớp, trừ ca đang khiếu nại; vector giữ trong thời gian tài xế còn hoạt động; GPS thô xóa sau khi tính điểm tuần và hết hạn khiếu nại. Con số ngày cụ thể chưa chốt. Hết hạn thì xóa ở kho, FaceCheck và sao lưu, có nhật ký xóa.
 - Tài xế rút đồng ý hoặc phản đối ở đâu, CaseCo phải phản hồi và thực hiện trong bao lâu (Nghị định 356, Điều 5), và việc phải báo tới FaceCheck: qua ứng dụng hoặc tổng đài. Phản hồi trong 2 ngày làm việc. Thực hiện rút đồng ý hoặc phản đối trong 15 ngày, 20 ngày nếu bên xử lý hay bên thứ ba phải cùng làm; xóa trong 20 ngày, tương ứng 30 ngày. CaseCo chuyển yêu cầu tới FaceCheck và lấy xác nhận đã thực hiện.
-- Nếu ảnh, vector hoặc GPS bị lộ: báo tài xế trong bao lâu, báo cơ quan nào theo mẫu nào, lưu hồ sơ vi phạm bao lâu, FaceCheck phải báo CaseCo thế nào (Nghị định 356, Điều 28–29): báo tài xế bị ảnh hưởng không quá 72 giờ kể từ khi phát hiện (Điều 29); báo cơ quan chuyên trách bảo vệ dữ liệu cá nhân theo Mẫu số 08 (Điều 28); lưu hồ sơ vi phạm ít nhất 5 năm kể từ khi khắc phục xong (chưa đối chiếu văn bản gốc). Hợp đồng buộc FaceCheck báo CaseCo ngay, đề xuất trong 24 giờ, để CaseCo kịp hạn 72 giờ.
+- Nếu ảnh, vector hoặc GPS bị lộ: báo tài xế trong bao lâu, báo cơ quan nào theo mẫu nào, lưu hồ sơ vi phạm bao lâu, FaceCheck phải báo CaseCo thế nào (Nghị định 356, Điều 28–29): báo tài xế bị ảnh hưởng không quá 72 giờ kể từ khi phát hiện (Điều 29); báo cơ quan chuyên trách bảo vệ dữ liệu cá nhân theo Mẫu số 08 (Điều 28); lưu hồ sơ vi phạm ít nhất 5 năm kể từ khi khắc phục xong (Nghị định 356/2025, Điều 29.1.c; đã đối chiếu handout 16). Hợp đồng buộc FaceCheck báo CaseCo ngay, đề xuất trong 24 giờ, để CaseCo kịp hạn 72 giờ.
 
 ## 6 · Kết luận
 
