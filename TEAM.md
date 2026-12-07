@@ -11,7 +11,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
 | 1 | @kienHD03 | | | Vai A (pháp lý & capstone): `ngay-06/co-so-phap-ly.csv`, `ngay-06/dong-y.csv`, `capstone/dpia-nhap.md`; kiểm chéo nội dung pháp lý Charter và mục đích DPIA. |
-| 2 | | | | |
+| 2 | @emvuthosan | | | Vai C (ẩn danh & rủi ro): `ngay-06/khai-quat.json`, `ngay-06/rui-ro.csv`; hỗ trợ rủi ro capstone, kiểm chéo luồng dữ liệu của vai B. |
 
 ## Vai trong ba chu trình và Lab 6
 
@@ -19,9 +19,9 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · cơ sở pháp lý | @kienHD03 | | |
-| Chu trình 2 · yêu cầu của chủ thể | | | |
-| Chu trình 3 · k-ẩn danh | | | @kienHD03 |
+| Chu trình 1 · cơ sở pháp lý | @kienHD03 | | @emvuthosan |
+| Chu trình 2 · yêu cầu của chủ thể | | @emvuthosan | |
+| Chu trình 3 · k-ẩn danh | @emvuthosan | | @kienHD03 |
 | Lab 6 | | @kienHD03 | |
 
 ## INDIVIDUAL
@@ -32,3 +32,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm: Phân tích cơ sở pháp lý cho 8 hoạt động `H1`–`H8` trong `ngay-06/co-so-phap-ly.csv`, chấm 4 màn hình đồng ý `A`–`D` theo 5 điều kiện hợp lệ trong `ngay-06/dong-y.csv`, chạy kiểm tra đạt 0 lỗi với `kiem_co_so.py` và `kiem_dong_y.py`, và soạn bản nháp DPIA 6 bước cho tính năng Gợi ý điểm đến tại `capstone/dpia-nhap.md`.
 - Điều học được: Phân biệt rõ giữa `THOA_THUAN` (Luật 91/2025 Điều 19.1.d) với `DONG_Y` (Điều 9) và 5 điều kiện đồng ý hợp lệ — đặc biệt là đồng ý bị ép ở màn hình C không có giá trị pháp lý để làm căn cứ cho FaceCheck; đồng thời nắm nguyên tắc mỗi mục đích phải có cơ sở riêng, không suy diễn quyền huấn luyện mô hình gợi ý từ thỏa thuận đặt xe và luôn ghi rõ giả định mở cần xác minh (như mã hóa `H7`, Catalog Ngày 3 và RACI Ngày 5).
+
+### @emvuthosan
+
+- Việc đã làm: Khái quát tuổi theo khoảng 10 năm trong `ngay-06/khai-quat.json` để bảng 12 dòng đạt k = 3 (l = 1, không bỏ dòng nào); chạy phần mở rộng 300 chuyến (tuổi khoảng 30 năm, quận gộp thành vùng, bỏ nhóm nhỏ) đạt k = 5, l = 2, bỏ 9 dòng (3,0%) rồi khôi phục cấu hình 12 dòng. Lập `ngay-06/rui-ro.csv` với 10 rủi ro cho tài xế, trong đó thêm R9 (GPS ghi cả khi không chở khách) và R10 (gửi ảnh căn cước sang Singapore mỗi ca); rủi ro còn lại cao nhất là 6 (R1 lộ sinh trắc tại nhà cung cấp, R3 quyết định tự động).
+- Điều học được: Đạt k-ẩn danh chưa có nghĩa là an toàn: nhóm 30–39 · Quận 3 · Nữ có 3 người nhưng cả 3 cùng đi Bệnh viện Ung bướu (l = 1), nên biết một người thuộc nhóm là biết họ đi khám ung bướu; cần xét thêm l-đa dạng. Điểm rủi ro sau biện pháp chỉ là dự kiến khi biện pháp thật sự được làm, nên không hạ điểm cho đẹp (R1 giữ 6 vì nhà cung cấp vẫn được giữ ảnh 90 ngày).
