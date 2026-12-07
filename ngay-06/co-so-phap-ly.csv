@@ -1,9 +1,9 @@
 ma,hoat_dong,ket_luan,co_so,nguyen_tac,ly_do
-H1,"Dùng vị trí đón, trả để ghép tài xế và tính cước",,,,
-H2,Gửi SMS khuyến mãi theo lịch sử chuyến cho khách chưa bật ô “nhận tiếp thị”,,,,
-H3,"Đọc danh bạ của khách để gợi ý “mời bạn bè”, ô cho phép bật sẵn",,,,
-H4,Cung cấp hành trình một chuyến cho cơ quan điều tra theo văn bản yêu cầu,,,,
-H5,Bán lịch sử chuyến cho công ty bảo hiểm để họ định giá phí xe,,,,
-H6,"Giữ ảnh khuôn mặt tài xế vô thời hạn sau khi tài xế nghỉ, “phòng khi cần”",,,,
-H7,"Dùng số chuyến đã gộp theo quận, không còn từng người, để điều phối xe",,,,
-H8,Khách bấm SOS: gửi vị trí thời gian thực của chuyến cho người thân,,,,
+H1,"Dùng vị trí đón, trả để ghép tài xế và tính cước",DUOC,THOA_THUAN,DUNG_MUC_DICH;TOI_THIEU,"Giả định dịch vụ đặt xe đã có thỏa thuận hợp lệ (Luật 91/2025 Điều 19.1.d) và vị trí đón, trả là cần thiết để ghép xe, tính cước; cần xác minh điều khoản thỏa thuận cụ thể."
+H2,"Gửi SMS khuyến mãi theo lịch sử chuyến cho khách chưa bật ô “nhận tiếp thị”",KHONG,DONG_Y,DUNG_MUC_DICH;TRACH_NHIEM,"Cần xin đồng ý riêng cho mục đích tiếp thị (Luật 91/2025 Điều 9) nhưng khách chưa bật ô; chưa có bằng chứng đồng ý nên không được gửi."
+H3,"Đọc danh bạ của khách để gợi ý “mời bạn bè”, ô cho phép bật sẵn",KHONG,DONG_Y,DUNG_MUC_DICH;TOI_THIEU,"Cần xin đồng ý riêng hợp lệ nhưng ô bật sẵn không phải hành động khẳng định (Luật 91/2025 Điều 9.4; NĐ 356/2025 Điều 6); cần xét thêm quyền của người trong danh bạ."
+H4,"Cung cấp hành trình một chuyến cho cơ quan điều tra theo văn bản yêu cầu",DUOC,CO_QUAN_NHA_NUOC,TOI_THIEU;TRACH_NHIEM,"Phục vụ hoạt động cơ quan nhà nước theo luật (Luật 91/2025 Điều 19.1.c); chỉ cung cấp đúng phạm vi một chuyến sau khi xác minh văn bản yêu cầu đúng thẩm quyền và lưu vết."
+H5,"Bán lịch sử chuyến cho công ty bảo hiểm để họ định giá phí xe",KHONG,KHONG_CO,DUNG_MUC_DICH;TOI_THIEU,"Đề bài không chứng minh ngoại lệ luật cho phép mua bán dữ liệu cá nhân (đối chiếu Điều 7 Luật 91/2025); không có cơ sở pháp lý để bán lịch sử chuyến cho bảo hiểm."
+H6,"Giữ ảnh khuôn mặt tài xế vô thời hạn sau khi tài xế nghỉ, “phòng khi cần”",KHONG,KHONG_CO,LUU_CO_THOI_HAN;TOI_THIEU,"Giữ ảnh khuôn mặt vô thời hạn sau khi tài xế nghỉ chỉ để phòng khi cần là không chứng minh mục đích xác định, sự cần thiết hay thời hạn lưu hợp lệ."
+H7,"Dùng số chuyến đã gộp theo quận, không còn từng người, để điều phối xe",DUOC,THOA_THUAN,DUNG_MUC_DICH;TOI_THIEU,"Giả định khâu xử lý dữ liệu gốc có thỏa thuận phù hợp và bảng gộp theo quận không còn định danh từng người; mã THOA_THUAN là mã tạm (vì script không nhận DUOC+KHONG_CO), cần xác nhận với giảng viên."
+H8,"Khách bấm SOS: gửi vị trí thời gian thực của chuyến cho người thân",DUOC,BAO_VE_TINH_MANG,TOI_THIEU;TRACH_NHIEM,"Giả định có tình huống khẩn cấp cần bảo vệ tính mạng, sức khỏe khi khách bấm SOS (Luật 91/2025 Điều 19.1.a); chỉ chia sẻ vị trí trong phạm vi cần thiết và lưu bằng chứng."
