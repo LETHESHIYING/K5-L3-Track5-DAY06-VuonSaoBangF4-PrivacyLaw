@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 06
 
-- **Tên nhóm** VuonSaoBangF4
-- **Lớp** K5-L3
+- **Tên nhóm** Vườn Sao Băng F4
+- **Lớp** C202
 - **Nhóm đọc chéo DPIA của chúng tôi**
 
 ## Thành viên
@@ -10,10 +10,10 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | @kienHD03 | | | Vai A (pháp lý & capstone): `ngay-06/co-so-phap-ly.csv`, `ngay-06/dong-y.csv`, `capstone/dpia-nhap.md`; kiểm chéo nội dung pháp lý Charter và mục đích DPIA. |
-| 2 | @emvuthosan | | | Vai C (ẩn danh & rủi ro): `ngay-06/khai-quat.json`, `ngay-06/rui-ro.csv`; hỗ trợ rủi ro capstone, kiểm chéo luồng dữ liệu của vai B. |
+| 1 | @kienHD03 | Hoàng Đăng Kiên| 2A202603636| Vai A (pháp lý & capstone): `ngay-06/co-so-phap-ly.csv`, `ngay-06/dong-y.csv`, `capstone/dpia-nhap.md`; kiểm chéo nội dung pháp lý Charter và mục đích DPIA. |
+| 2 | @emvuthosan | Đào Trường Vũ | 2A202603721 | Vai C (ẩn danh & rủi ro): `ngay-06/khai-quat.json`, `ngay-06/rui-ro.csv`; hỗ trợ rủi ro capstone, kiểm chéo luồng dữ liệu của vai B. |
 | 3 | @LETHESHIYING | Lê Thế Anh | 2A202603983 | Vai B: bản đồ mục đích, luồng dữ liệu và mục bảo vệ dữ liệu cá nhân trong Charter. |
-| 4 | @bngcVu |Bùi Ngọc Vũ |2A202603463 | Vai D (tích hợp & kiểm tra cuối): `ngay-06/muc-dich.csv`, `ngay-06/dpia.md`, `ngay-06/lab-6.md`, `TEAM.md`, `ket-qua/dpia-tom-tat.md`. |
+| 4 | @bngcVu | | | Vai D (tích hợp & kiểm tra cuối): `ngay-06/muc-dich.csv`, `ngay-06/dpia.md`, `ngay-06/lab-6.md`, `TEAM.md`, `ket-qua/dpia-tom-tat.md`; Người chạy ở Chu trình 2, Người đọc ở Chu trình 3, Người gõ ở Lab 6. |
 
 ## Vai trong ba chu trình và Lab 6
 
@@ -47,5 +47,5 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @bngcVu
 
-- Việc đã làm: Tích hợp phần bàn giao của vai A, B, C; dùng trợ lý AI soạn bản nháp `ngay-06/muc-dich.csv`, `ngay-06/dpia.md`, `ngay-06/lab-6.md`; chạy `kiem_dpia.py` và `labkit` để kiểm tra.
+- Việc đã làm: Kiểm tra bàn giao của vai A, B, C; tích hợp và dùng trợ lý AI soạn bản nháp 5 mục đích `P1`–`P5` trong `ngay-06/muc-dich.csv`, DPIA FaceCheck/SafeScore trong `ngay-06/dpia.md` (đề xuất kết luận `DUNG`) và `ngay-06/lab-6.md`; chạy `kiem_dpia.py` (không còn lỗi hình thức) và `labkit`; cập nhật phần vai D trong `TEAM.md`.
 - Điều học được: 
