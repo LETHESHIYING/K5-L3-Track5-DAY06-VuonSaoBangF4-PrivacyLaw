@@ -1,2 +1,11 @@
 ma,rui_ro,loai,kha_nang,muc_hai,bien_phap,owner,kha_nang_sau,muc_hai_sau
-R1,Ảnh khuôn mặt bị lộ từ nhà cung cấp,LO_LOT,2,3,Hợp đồng xử lý dữ liệu; xóa ảnh sau 24 giờ,Trưởng vận hành tài xế,1,3
+R1,"Lộ ảnh hoặc vector sinh trắc tại nhà cung cấp",LO_LOT,3,3,"Mã hóa và giới hạn quyền; thẩm định nhà cung cấp; hợp đồng buộc báo sự cố cho CaseCo kịp hạn 72 giờ và xóa ảnh ngay sau khi so khớp thay vì giữ 90 ngày. Khả năng sau vẫn để 2 cho tới khi nhà cung cấp xác nhận xóa bằng văn bản.",Trưởng vận hành tài xế,2,3
+R2,"Nhà cung cấp dùng ảnh ngoài mục đích xác thực",SAI_MUC_DICH,2,3,"Dừng dùng ảnh để cải thiện mô hình cho đến khi chứng minh căn cứ; sửa hợp đồng và kiểm toán.",Giám đốc sản phẩm,1,3
+R3,"Khóa tài khoản hoặc giảm chuyến do kết quả sai",QUYET_DINH_TU_DONG,3,3,"Tạm dừng quyết định bất lợi tự động; có người độc lập rà soát và kênh kháng nghị.",Trưởng vận hành tài xế,2,3
+R4,"Chuyển dữ liệu xuyên biên giới thiếu kiểm soát",CHUYEN_NUOC_NGOAI,2,3,"Xác minh vị trí và bên nhận; lập hồ sơ phù hợp; thẩm định hợp đồng và quyền truy cập.",Giám đốc sản phẩm,1,3
+R5,"SDK thu danh bạ (dữ liệu của người thứ ba) và danh sách ứng dụng (dữ liệu nhạy cảm) không cần thiết",THU_THUA,3,3,"Tắt quyền thu mặc định; kiểm tra SDK và xử lý các bản sao đã thu.",Giám đốc sản phẩm,1,3
+R6,"Ảnh và GPS được lưu quá lâu",LUU_QUA_HAN,2,3,"Duyệt thời hạn theo mục đích; xóa và xác minh cả nhà cung cấp cùng bản sao lưu.",Trưởng vận hành tài xế,1,3
+R7,"Tài xế không hiểu cách chấm điểm hoặc khiếu nại",KHONG_MINH_BACH,2,2,"Thông báo dễ hiểu; mở kênh khiếu nại có người trả lời và lưu bằng chứng.",Trưởng vận hành tài xế,1,2
+R8,"Sai số GPS hoặc thiết bị làm sai điểm an toàn",SAI_SOT,2,2,"Kiểm tra chất lượng cảm biến; cho tài xế yêu cầu người xem lại.",Trưởng vận hành tài xế,1,2
+R9,"GPS, tốc độ, gia tốc ghi liên tục cả khi tài xế không chở khách, lộ nơi ở và đời sống riêng",THU_THUA,3,3,"Chỉ ghi khi đang trong chuyến; giảm tần suất GPS; tính sự kiện phanh, tăng tốc gấp trên điện thoại và chỉ gửi sự kiện về kho.",Giám đốc sản phẩm,1,3
+R10,"Gửi ảnh căn cước sang nhà cung cấp ở Singapore mỗi ca dù chỉ cần đối chiếu một lần",THU_THUA,3,3,"Chỉ dùng anh_cccd một lần khi đăng ký để tạo mẫu khuôn mặt; các ca sau so khớp với mẫu, không gửi lại ảnh căn cước.",Trưởng vận hành tài xế,1,3
